@@ -1,0 +1,414 @@
+{
+  "_metadata": {
+    "name": "GPT-5.5 global remote-sensing prompt pool",
+    "version": "gpt55_v1",
+    "source": "MLLM-generated candidate phrases from 5% unlabeled calibration images across remote-sensing domains",
+    "usage": "Dataset-specific GT-free calibration uses class names as anchors and selects prompts from this shared pool.",
+    "alignment": "The pool explicitly preserves high-value phrases observed in existing exp lexicons as lexical anchors, while final dataset-specific selection remains GT-free."
+  },
+  "background": {
+    "prompts": [
+      "background",
+      "Land Cover",
+      "other",
+      "sky",
+      "scene background",
+      "unlabeled background",
+      "mixed background",
+      "background clutter",
+      "ambiguous region",
+      "miscellaneous land",
+      "other object",
+      "scattered objects",
+      "cluttered ground",
+      "non target region",
+      "visually mixed area"
+    ]
+  },
+  "clutter": {
+    "prompts": [
+      "clutter",
+      "mixed",
+      "scattered",
+      "urban clutter",
+      "small clutter",
+      "scene clutter",
+      "mixed debris",
+      "miscellaneous object",
+      "scattered small objects",
+      "ambiguous urban object",
+      "irregular background object",
+      "unstructured clutter"
+    ]
+  },
+  "road": {
+    "prompts": [
+      "road",
+      "paved",
+      "connected",
+      "paved surface",
+      "pavement",
+      "path",
+      "sidewalk",
+      "asphalt road",
+      "paved road",
+      "street",
+      "traffic lane",
+      "road surface",
+      "linear road corridor",
+      "connected paved path",
+      "dark asphalt strip",
+      "urban road network",
+      "vehicle lane",
+      "narrow paved road"
+    ]
+  },
+  "impervious_surface": {
+    "prompts": [
+      "impervious surface",
+      "paved surface",
+      "pavement",
+      "paved",
+      "paved area",
+      "sealed surface",
+      "concrete surface",
+      "asphalt surface",
+      "paved ground",
+      "hard ground surface",
+      "urban impervious area",
+      "connected impervious region",
+      "light concrete ground",
+      "non vegetated paved area"
+    ]
+  },
+  "building": {
+    "prompts": [
+      "building",
+      "building rooftop",
+      "urban building",
+      "building footprint",
+      "building block",
+      "rectangular building",
+      "house",
+      "residential building",
+      "industrial building",
+      "overhead building",
+      "building from above",
+      "man made structure",
+      "roofed structure"
+    ]
+  },
+  "roof": {
+    "prompts": [
+      "roof",
+      "Rooftops",
+      "rooftop",
+      "building roof",
+      "urban roof",
+      "roof structure",
+      "red roof",
+      "yellow roof",
+      "gray roof",
+      "bright roof plane",
+      "flat rooftop",
+      "sloped rooftop",
+      "roof surface"
+    ]
+  },
+  "facade": {
+    "prompts": [
+      "facade",
+      "Exterior walls",
+      "building facade",
+      "exterior wall",
+      "wall",
+      "vertical building wall",
+      "front wall",
+      "side wall",
+      "urban facade surface"
+    ]
+  },
+  "low_vegetation": {
+    "prompts": [
+      "low vegetation",
+      "grass",
+      "red lawn",
+      "yard",
+      "grey grassland",
+      "green field",
+      "short grass",
+      "lawn",
+      "yard",
+      "ground vegetation",
+      "green ground cover",
+      "low plant cover",
+      "herbaceous vegetation",
+      "low vegetation area",
+      "grassland",
+      "short green vegetation",
+      "open grassy patch",
+      "vegetated ground"
+    ]
+  },
+  "vegetation": {
+    "prompts": [
+      "vegetation",
+      "green vegetation",
+      "plant cover",
+      "natural vegetation",
+      "dense vegetation",
+      "vegetated region",
+      "greenery",
+      "urban greenery",
+      "lotus leaves",
+      "aquatic vegetation"
+    ]
+  },
+  "tree": {
+    "prompts": [
+      "tree",
+      "forests",
+      "red tree",
+      "tree canopy",
+      "tree crown",
+      "tall tree",
+      "woody vegetation",
+      "tree cluster",
+      "forest tree",
+      "dense tree canopy",
+      "individual tree crown",
+      "irregular tree canopy",
+      "red tree crown",
+      "shadowed tree canopy"
+    ]
+  },
+  "forest": {
+    "prompts": [
+      "forest",
+      "forests",
+      "dense forest",
+      "natural woodland",
+      "woodland",
+      "forest canopy",
+      "tree covered region",
+      "continuous tree cover",
+      "dense woodland",
+      "natural forest patch"
+    ]
+  },
+  "vehicle": {
+    "prompts": [
+      "vehicle",
+      "road vehicle",
+      "parked vehicle",
+      "small vehicle",
+      "vehicle object",
+      "automobile",
+      "car",
+      "parked car",
+      "small car",
+      "car roof",
+      "bright vehicle",
+      "compact vehicle"
+    ]
+  },
+  "large_vehicle": {
+    "prompts": [
+      "large vehicle",
+      "truck",
+      "bus",
+      "large road vehicle",
+      "rectangular large vehicle",
+      "heavy vehicle",
+      "cargo truck"
+    ]
+  },
+  "small_vehicle": {
+    "prompts": [
+      "small vehicle",
+      "compact car",
+      "small car",
+      "parked small vehicle",
+      "tiny vehicle object",
+      "vehicle from above",
+      "small bright vehicle"
+    ]
+  },
+  "water": {
+    "prompts": [
+      "water",
+      "water body",
+      "river",
+      "lake",
+      "pond",
+      "swimming pool",
+      "continuous water surface",
+      "smooth water region",
+      "dark water area",
+      "open water",
+      "canal water",
+      "river basin"
+    ]
+  },
+  "bareland": {
+    "prompts": [
+      "bareland",
+      "barren",
+      "bare soil",
+      "exposed earth",
+      "wasteland",
+      "non vegetated soil",
+      "dry bare ground",
+      "open soil patch",
+      "sparse barren land",
+      "earth surface"
+    ]
+  },
+  "agricultural": {
+    "prompts": [
+      "agricultural land",
+      "agricultural",
+      "cropland",
+      "farmland",
+      "cultivated field",
+      "crop field",
+      "rectangular farmland",
+      "planted field",
+      "agriculture land",
+      "field parcel",
+      "rural cultivated area"
+    ]
+  },
+  "ship": {
+    "prompts": [
+      "ship",
+      "vessel",
+      "boat",
+      "harbor ship",
+      "moored ship",
+      "ship hull",
+      "large vessel",
+      "ship from above"
+    ]
+  },
+  "storage_tank": {
+    "prompts": [
+      "storage tank",
+      "store tank",
+      "oil tank",
+      "cylindrical container",
+      "cylindrical tank",
+      "round storage tank",
+      "industrial tank",
+      "bright circular tank",
+      "tank roof"
+    ]
+  },
+  "baseball_diamond": {
+    "prompts": [
+      "baseball diamond",
+      "baseball field",
+      "diamond shaped field",
+      "sports diamond",
+      "baseball infield"
+    ]
+  },
+  "tennis_court": {
+    "prompts": [
+      "tennis court",
+      "rectangular tennis court",
+      "sports court",
+      "court with boundary lines",
+      "green tennis court"
+    ]
+  },
+  "basketball_court": {
+    "prompts": [
+      "basketball court",
+      "rectangular basketball court",
+      "sports court",
+      "court surface",
+      "marked basketball court"
+    ]
+  },
+  "track_field": {
+    "prompts": [
+      "running track",
+      "athletic track",
+      "track field",
+      "oval running track",
+      "red athletic track",
+      "ground track field"
+    ]
+  },
+  "bridge": {
+    "prompts": [
+      "bridge",
+      "road bridge",
+      "linear bridge span",
+      "bridge over water",
+      "elevated bridge",
+      "bridge deck"
+    ]
+  },
+  "helicopter": {
+    "prompts": [
+      "helicopter",
+      "helicopter from above",
+      "rotor aircraft",
+      "small helicopter",
+      "helicopter pad object"
+    ]
+  },
+  "roundabout": {
+    "prompts": [
+      "roundabout",
+      "traffic circle",
+      "circular road junction",
+      "road roundabout",
+      "central traffic island"
+    ]
+  },
+  "soccer_field": {
+    "prompts": [
+      "soccer field",
+      "football field",
+      "sports field",
+      "green rectangular field",
+      "marked soccer pitch",
+      "soccer ball field"
+    ]
+  },
+  "plane": {
+    "prompts": [
+      "plane",
+      "aircraft",
+      "airplane",
+      "aircraft from above",
+      "parked aircraft",
+      "winged aircraft",
+      "airport plane"
+    ]
+  },
+  "harbor": {
+    "prompts": [
+      "harbor",
+      "port",
+      "dock",
+      "pier",
+      "harbor area",
+      "ship docking area",
+      "coastal port facility"
+    ]
+  },
+  "human": {
+    "prompts": [
+      "human",
+      "person",
+      "pedestrian",
+      "small human figure",
+      "standing person",
+      "person from above"
+    ]
+  }
+}
