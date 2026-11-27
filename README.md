@@ -1,6 +1,26 @@
-# ROSE-SAM3
+<div align="center">
 
-Response-guided PromptBank compilation and semantic–instance cooperation for frozen SAM 3 remote-sensing segmentation.
+<h1>ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation</h1>
+
+<p>
+  <strong>Yanghui Song</strong>, <strong>Chengfu Yang</strong>, <strong>Yongpeng Wen</strong>, <strong>Zhanxuan Hu</strong>,<br>
+  <strong>Wei Lu</strong>, <strong>Qi Ming</strong>, <strong>Nanqing Liu</strong>, and <strong>Heng-Chao Li</strong>, <em>Senior Member, IEEE</em>
+</p>
+
+<p>
+  <a href="https://arxiv.org/abs/2611.28112"><img src="https://img.shields.io/badge/arXiv-2611.28112-b31b1b.svg" alt="arXiv"></a>
+  <a href="#citation"><img src="https://img.shields.io/badge/BibTeX-Citation-blue.svg" alt="BibTeX"></a>
+</p>
+
+<p>
+  Paper: <a href="https://arxiv.org/abs/2611.28112">https://arxiv.org/abs/2611.28112</a>
+</p>
+
+<p>
+  <em>Response-guided PromptBank compilation and semantic–instance cooperation for frozen SAM 3 remote-sensing segmentation.</em>
+</p>
+
+</div>
 
 ## Overview and results
 
@@ -19,21 +39,21 @@ The released iSAID PromptBank contains 25 queries; its mIoU has not been re-eval
 Use Linux with an NVIDIA GPU. The environment uses Python 3.10, PyTorch 2.4.0 and CUDA 12.1.
 
 ```bash
-git clone https://github.com/YanghuiSong/ROSE-SAM3.git
+git clone [https://github.com/YanghuiSong/ROSE-SAM3.git](https://github.com/YanghuiSong/ROSE-SAM3.git)
 cd ROSE-SAM3
 conda env create -f environment.yml
 conda activate rose-sam3
 
 export PIP_CONSTRAINT="$PWD/requirements.txt"
 python -m pip install torch==2.4.0 torchvision==0.19.0 \
-  --index-url https://download.pytorch.org/whl/cu121
+  --index-url [https://download.pytorch.org/whl/cu121](https://download.pytorch.org/whl/cu121)
 python -m pip install -r requirements.txt
 python -m pip install openmim
 mim install 'mmengine==0.10.7'
 mim install 'mmcv>=2.0.0,<2.2.0'
 python -m pip install mmsegmentation==1.2.2
 
-git clone https://github.com/facebookresearch/sam3.git "$HOME/src/sam3"
+git clone [https://github.com/facebookresearch/sam3.git](https://github.com/facebookresearch/sam3.git) "$HOME/src/sam3"
 git -C "$HOME/src/sam3" checkout a13e358df479a80938c8bfed0e0754bea8fdb277
 python -m pip install --no-deps -e "$HOME/src/sam3"
 ```
@@ -68,3 +88,19 @@ Results are saved to `work_dirs/main_table/<dataset>/`.
 We thank [SAM 3](https://github.com/facebookresearch/sam3), [SegEarth-OV3](https://github.com/earth-insights/SegEarth-OV-3), [RSGPNet](https://github.com/wangshanwen001/RSGPNet), and the dataset providers.
 
 Original code is available under the [MIT License](LICENSE).
+
+## Citation
+
+If you find ROSE-SAM3 useful in your research, please consider citing:
+
+```bibtex
+@misc{song2026rosesam3responseorientedpromptselection,
+      title={ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation}, 
+      author={Yanghui Song and Chengfu Yang and Yongpeng Wen and Zhanxuan Hu and Wei Lu and Qi Ming and Nanqing Liu and Heng-Chao Li},
+      year={2026},
+      eprint={2611.28112},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={[https://arxiv.org/abs/2611.28112](https://arxiv.org/abs/2611.28112)}, 
+}
+```
