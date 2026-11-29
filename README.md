@@ -71,6 +71,8 @@ MMCV must match the installed PyTorch/CUDA combination; see the [MMCV installati
 
 ## Segmentation inference
 
+See [Data preparation](data_prepare.md) for download links and the expected dataset directories.
+
 The frozen PromptBanks and dataset settings are included.
 
 ```bash
