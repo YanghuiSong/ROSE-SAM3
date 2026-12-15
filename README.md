@@ -8,12 +8,10 @@
 </p>
 
 <p>
+  <a href="https://yanghuisong.github.io/rose-sam3/"><img src="https://img.shields.io/badge/Project-Page-146c58.svg" alt="Project Page"></a>
+  <a href="https://ieeexplore.ieee.org/document/11844496"><img src="https://img.shields.io/badge/IEEE_TGRS-Paper-00629B.svg" alt="IEEE TGRS"></a>
   <a href="https://arxiv.org/abs/2611.28112"><img src="https://img.shields.io/badge/arXiv-2611.28112-b31b1b.svg" alt="arXiv"></a>
   <a href="#citation"><img src="https://img.shields.io/badge/BibTeX-Citation-blue.svg" alt="BibTeX"></a>
-</p>
-
-<p>
-  Paper: <a href="https://arxiv.org/abs/2611.28112">https://arxiv.org/abs/2611.28112</a>
 </p>
 
 <p>
@@ -96,13 +94,13 @@ Original code is available under the [MIT License](LICENSE).
 If you find ROSE-SAM3 useful in your research, please consider citing:
 
 ```bibtex
-@misc{song2026rosesam3responseorientedpromptselection,
-      title={ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation}, 
-      author={Yanghui Song and Chengfu Yang and Yongpeng Wen and Zhanxuan Hu and Wei Lu and Qi Ming and Nanqing Liu and Heng-Chao Li},
-      year={2026},
-      eprint={2611.28112},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={[https://arxiv.org/abs/2611.28112](https://arxiv.org/abs/2611.28112)}, 
-}
+@ARTICLE{11844496,
+  author={Song, Yanghui and Yang, Chengfu and Wen, Yongpeng and Hu, Zhanxuan and Lu, Wei and Ming, Qi and Liu, Nanqing and Li, Heng-Chao},
+  journal={IEEE Transactions on Geoscience and Remote Sensing}, 
+  title={ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  doi={10.1109/TGRS.2026.3763564}}
 ```
