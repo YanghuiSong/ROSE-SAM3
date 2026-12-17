@@ -30,7 +30,6 @@
 
 ![Controlled-degradation comparison](figures/rose_sam3_qualitative_degraded_paper.png)
 
-The released iSAID PromptBank contains 25 queries; its mIoU has not been re-evaluated against the paper's 26-query configuration.
 
 ## Installation
 
